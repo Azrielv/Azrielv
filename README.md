@@ -16,13 +16,14 @@ I'm a Computer Science student at MSU Shah Alam who builds web and mobile apps, 
 ### `> SELECT GAME`
 
 <p align="center">
-  <a href="https://volcano-tracker-six.vercel.app"><img src="assets/volcano-tracker.svg" width="265" alt="Volcano Tracker: live eruptions on a satellite map. Open the demo."></a>
-  <a href="https://berdua-eight.vercel.app"><img src="assets/berdua.svg" width="265" alt="Berdua: couple planner app for dates, places and budget. Open the app."></a>
-  <a href="https://mlbb-draft-lab-two.vercel.app"><img src="assets/mlbb-draft-lab.svg" width="265" alt="MLBB Draft Lab: pick and ban helper from pro match data. Open the demo."></a>
+  <a href="https://azrielv.github.io/gta6/"><img src="assets/route-1a.svg" width="390" alt="Route 1A: interactive map and guide for GTA 6. Open the site."></a>
+  <a href="https://volcano-tracker-six.vercel.app"><img src="assets/volcano-tracker.svg" width="390" alt="Volcano Tracker: live eruptions on a satellite map. Open the demo."></a>
+  <a href="https://berdua-eight.vercel.app"><img src="assets/berdua.svg" width="390" alt="Berdua: couple planner app for dates, places and budget. Open the app."></a>
+  <a href="https://mlbb-draft-lab-two.vercel.app"><img src="assets/mlbb-draft-lab.svg" width="390" alt="MLBB Draft Lab: pick and ban helper from pro match data. Open the demo."></a>
 </p>
 
 <p align="center">
-  Source code: <a href="https://github.com/Azrielv/volcano-tracker">volcano-tracker</a> · <a href="https://github.com/Azrielv/berdua">berdua</a> · <a href="https://github.com/Azrielv/mlbb-draft-lab">mlbb-draft-lab</a>
+  Source code: <a href="https://github.com/Azrielv/gta6">gta6</a> · <a href="https://github.com/Azrielv/volcano-tracker">volcano-tracker</a> · <a href="https://github.com/Azrielv/berdua">berdua</a> · <a href="https://github.com/Azrielv/mlbb-draft-lab">mlbb-draft-lab</a>
 </p>
 
 ### `> INVENTORY`
